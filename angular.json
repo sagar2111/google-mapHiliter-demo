@@ -16,6 +16,7 @@
             "outputPath": "dist/google-map-demo",
             "index": "src/index.html",
             "main": "src/main.ts",
+            "aot": false,
             "polyfills": [
               "zone.js"
             ],
@@ -94,5 +95,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "0c4fc812-0ca2-4670-8091-f97830530abd"
   }
 }

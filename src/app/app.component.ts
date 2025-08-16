@@ -3,8 +3,15 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'google-map-demo';
+  zipCodes: string[] = [];
+  selectedZips: string = '';
+
+  highlight() {
+    this.zipCodes = this.selectedZips
+      .split(',')
+      .map(z => z.trim())
+      .filter(z => z.length > 0);
+  }
 }
